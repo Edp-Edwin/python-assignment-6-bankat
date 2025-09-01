@@ -11,7 +11,17 @@ def task1_sum_of_two_numbers(a, b):
     and returns their sum.
     Test the function by calling it with different numbers.
     """
-    pass
+
+    
+    return a + b
+
+print(task1_sum_of_two_numbers(3, 5))
+print(task1_sum_of_two_numbers(-2, 10))
+print(task1_sum_of_two_numbers(0, 0))
+print(task1_sum_of_two_numbers(7.5, 2.5))
+
+
+    #pass
 
 
 # 2
@@ -21,7 +31,14 @@ def task2_square_number(n):
     Write a function that accepts a number and returns its square.
     Example: square_number(5) → 25
     """
-    pass
+    
+    return n * n  
+print(task2_square_number(5))    
+print(task2_square_number(-4))  
+print(task2_square_number(0))  
+print(task2_square_number(3.5))
+
+    #pass
 
 
 # 3
@@ -31,7 +48,14 @@ def task3_greet_user(name):
     Write a function that accepts a person's name as a parameter
     and prints a greeting message like: "Hello, John!"
     """
-    pass
+    
+    
+    print("Hello, " + name + "!")
+task3_greet_user("John")  
+task3_greet_user("Alice")  
+task3_greet_user("Paul")
+
+    #pass
 
 
 # 4
@@ -42,7 +66,15 @@ def task4_area_of_rectangle(length, width):
     and returns its area.
     Formula: area = length * width
     """
-    pass
+    
+    return length * width   
+
+print(task4_area_of_rectangle(5, 10))   
+print(task4_area_of_rectangle(7, 3))    
+print(task4_area_of_rectangle(0, 8))   
+print(task4_area_of_rectangle(4.5, 2))
+
+    #pass
 
 
 # 5
@@ -53,7 +85,16 @@ def task5_perimeter_of_square(side):
     and returns its perimeter.
     Formula: perimeter = 4 * side
     """
-    pass
+
+    
+    return 4 * side  
+
+print(task5_perimeter_of_square(5))   
+print(task5_perimeter_of_square(10))   
+print(task5_perimeter_of_square(0))   
+print(task5_perimeter_of_square(2.5))
+
+    #pass
 
 
 # 6
@@ -63,7 +104,16 @@ def task6_celsius_to_fahrenheit(celsius):
     Write a function that converts a temperature from Celsius to Fahrenheit.
     Formula: (celsius * 9/5) + 32
     """
-    pass
+
+    
+    return (celsius * 9/5) + 32
+
+print(task6_celsius_to_fahrenheit(0))   
+print(task6_celsius_to_fahrenheit(100))   
+print(task6_celsius_to_fahrenheit(-40))  
+print(task6_celsius_to_fahrenheit(37))
+
+    #pass
 
 
 # 7
@@ -73,7 +123,16 @@ def task7_find_max(a, b, c):
     Write a function that accepts three numbers as parameters
     and returns the largest number.
     """
-    pass
+
+    
+    return max(a, b, c)  
+
+print(task7_find_max(3, 7, 5))   
+print(task7_find_max(-10, -5, -20)) 
+print(task7_find_max(0, 0, 0))   
+print(task7_find_max(8.5, 2.3, 8.4))
+
+    #pass
 
 
 # 8
@@ -83,7 +142,19 @@ def task8_even_or_odd(n):
     Write a function that accepts a number and returns
     "Even" if the number is even, and "Odd" if the number is odd.
     """
-    pass
+
+    
+    if n % 2 == 0:    
+        return "Even"
+    else:
+        return "Odd"
+
+print(task8_even_or_odd(4))    
+print(task8_even_or_odd(7))   
+print(task8_even_or_odd(0))   
+print(task8_even_or_odd(-5))
+
+    #pass
 
 
 # 9
@@ -94,7 +165,23 @@ def task9_count_vowels(word):
     and returns the number of vowels (a, e, i, o, u) in the word.
     Example: count_vowels("apple") → 2
     """
-    pass
+
+    
+
+    vowels = "aeiouAEIOU"  
+    count = 0             
+    for letter in word:    
+        if letter in vowels:
+            count += 1      
+
+    return count
+        
+print(task9_count_vowels("apple"))    
+print(task9_count_vowels("banana"))   
+print(task9_count_vowels("sky"))     
+print(task9_count_vowels("Education"))
+
+    #pass
 
 
 # 10
@@ -105,7 +192,21 @@ def task10_multiply_list(numbers):
     and returns the product of all the numbers in the list.
     Example: multiply_list([1, 2, 3, 4]) → 24
     """
-    pass
+
+   
+    product = 1  
+    for num in numbers:  
+        product *= num    
+
+    return product
+
+print(task10_multiply_list([1, 2, 3, 4]))  
+print(task10_multiply_list([5, 10]))      
+print(task10_multiply_list([2, -3, 4]))    
+print(task10_multiply_list([7]))          
+print(task10_multiply_list([]))
+
+    #pass
 
 
 # 11
@@ -116,7 +217,21 @@ def task11_reverse_string(text):
     and returns the string reversed.
     Example: reverse_string("hello") → "olleh"
     """
-    pass
+
+   
+    product = 1  
+    for num in numbers:  
+        product *= num    
+
+    return product
+
+print(task10_multiply_list([1, 2, 3, 4]))  
+print(task10_multiply_list([5, 10]))      
+print(task10_multiply_list([2, -3, 4]))    
+print(task10_multiply_list([7]))          
+print(task10_multiply_list([]))
+
+    #pass
 
 
 # 12
@@ -126,11 +241,27 @@ def task12_is_prime(n):
     Write a function that accepts a number as a parameter
     and returns True if the number is prime, otherwise False.
     """
-    pass
+
+    if n <= 1:
+        return False  
+    
+    for i in range(2, int(n**0.5) + 1):  
+        if n % i == 0: 
+            return False
+    return True 
+
+print(task12_is_prime(2))   
+print(task12_is_prime(11))  
+print(task12_is_prime(15))  
+print(task12_is_prime(1))   
+print(task12_is_prime(0))   
+print(task12_is_prime(-7))
+
+    #pass
 
 
 # 13
-def task13_scope_demo():
+
     """
     Task 13:
     Demonstrate local and global scope.
@@ -138,7 +269,19 @@ def task13_scope_demo():
     create a local variable with the same name. Print both
     to show how local and global scope works.
     """
-    pass
+
+    
+# Global variable
+message = "I am a GLOBAL variable"
+def task13_scope_demo():
+#Local Global Scope 
+    message = "I am a LOCAL variable"
+    print("Inside function:", message)  
+
+task13_scope_demo()
+print("Outside function:", message)
+
+    #pass
 
 
 # 14
@@ -149,7 +292,17 @@ def task14_sum_list(numbers):
     and returns the sum of all the elements in the list.
     Do not use Python's built-in sum() function.
     """
-    pass
+
+    total = 0  
+    for num in numbers:  
+        total += num     
+    return total
+
+print(task14_sum_list([1, 2, 3, 4]))   
+print(task14_sum_list([10, -5, 7]))    
+print(task14_sum_list([]))
+
+    #pass
 
 
 # 15
@@ -160,7 +313,24 @@ def task15_average_of_list(numbers):
     and returns the average.
     Formula: average = sum of numbers / count of numbers
     """
-    pass
+
+
+    if len(numbers) == 0:  
+        return 0
+    total = 0
+    for num in numbers:
+        total += num   
+    
+    average = total / len(numbers)  
+    return average
+
+
+print(task15_average_of_list([1, 2, 3, 4]))   
+print(task15_average_of_list([10, 20, 30]))   
+print(task15_average_of_list([5]))         
+print(task15_average_of_list([]))
+
+    #pass
 
 
 # 16
@@ -171,7 +341,22 @@ def task16_factorial(n):
     using a loop (not recursion).
     Example: factorial(5) → 120
     """
-    pass
+
+    if n < 0:
+        return "Invalid input. Factorial is not defined for negative numbers."
+    
+    result = 1
+    for i in range(1, n + 1):
+        result *= i
+    return result
+
+print(task16_factorial(5))  
+print(task16_factorial(0))   
+print(task16_factorial(1))   
+print(task16_factorial(7))   
+print(task16_factorial(-3))  
+
+    #pass
 
 
 # 17
@@ -182,7 +367,21 @@ def task17_palindrome_check(word):
     A palindrome reads the same forwards and backwards.
     Example: palindrome_check("madam") → True
     """
-    pass
+
+    word = word.lower()
+
+    if word == word[::-1]:
+        return True
+    else:
+        return False
+
+print(task17_palindrome_check("madam"))   
+print(task17_palindrome_check("level"))   
+print(task17_palindrome_check("Python")) 
+print(task17_palindrome_check("Racecar"))
+print(task17_palindrome_check("hello"))
+
+    #pass
 
 
 # 18
@@ -193,7 +392,17 @@ def task18_convert_minutes_to_hours(minutes):
     and converts it into hours and minutes.
     Example: 130 minutes → "2 hour(s) 10 minute(s)"
     """
-    pass
+
+    hours = minutes // 60
+    remaining_minutes = minutes % 60
+    return f"{hours} hour(s) {remaining_minutes} minute(s)"
+
+print(task18_convert_minutes_to_hours(130))
+print(task18_convert_minutes_to_hours(60))
+print(task18_convert_minutes_to_hours(75))
+print(task18_convert_minutes_to_hours(45))
+
+    #pass
 
 
 # 19
@@ -204,7 +413,16 @@ def task19_find_min(numbers):
     and returns the smallest number.
     Do not use Python's built-in min() function.
     """
-    pass
+
+    if not numbers:
+        return None
+    smallest = numbers[0]
+    for num in numbers[1:]:
+        if num < smallest:
+            smallest = num
+    return smallest
+
+    #pass
 
 
 # 20
@@ -214,7 +432,15 @@ def task20_simple_interest(principal, rate, time):
     Write a function that calculates simple interest.
     Formula: (principal * rate * time) / 100
     """
-    pass
+    
+    interest = (principal * rate * time) / 100
+    return interest
+
+print(task20_simple_interest(1000, 5, 2))   
+print(task20_simple_interest(1500, 4, 3))   
+print(task20_simple_interest(2000, 7.5, 1))
+
+    #pass
 
 
 # 21
@@ -226,7 +452,29 @@ def task21_calculator(a, b, operation):
     and return the result.
     Example: calculator(4, 2, "+") → 6
     """
-    pass
+
+    if operation == "+":
+        return a + b
+    elif operation == "-":
+        return a - b
+    elif operation == "*":
+        return a * b
+    elif operation == "/":
+        if b != 0:
+            return a / b
+        else:
+            return "Error: Division by zero"
+    else:
+        return "Invalid operation"
+
+print(task21_calculator(4, 2, "+"))  # 6
+print(task21_calculator(4, 2, "-"))  # 2
+print(task21_calculator(4, 2, "*"))  # 8
+print(task21_calculator(4, 2, "/"))  # 2.0
+print(task21_calculator(4, 0, "/"))  # Error: Division by zero
+print(task21_calculator(4, 2, "%"))  # Invalid operation
+
+    #pass
 
 
 # 22
@@ -236,7 +484,18 @@ def task22_string_length(text):
     Write a function that accepts a string
     and returns its length without using len().
     """
-    pass
+
+    count = 0
+    for _ in text:
+        count += 1
+    return count
+
+print(task22_string_length("hello"))        
+print(task22_string_length(""))             
+print(task22_string_length("Python"))       
+print(task22_string_length("OpenAI GPT"))   
+
+    #pass
 
 
 # 23
@@ -252,7 +511,37 @@ def task23_grade_student(score):
     E: 30–39
     F: 0–29
     """
-    pass
+
+    
+    
+    if not isinstance(score, (int, float)):
+        raise TypeError("score must be a number")
+    if score < 0 or score > 100:
+        return "Invalid score"
+
+    
+    if 70 <= score <= 100:
+        return "A"
+    elif 60 <= score <= 69:
+        return "B"
+    elif 50 <= score <= 59:
+        return "C"
+    elif 40 <= score <= 49:
+        return "D"
+    elif 30 <= score <= 39:
+        return "E"
+    else:
+        return "F"
+
+print(task23_grade_student(85))   
+print(task23_grade_student(65))   
+print(task23_grade_student(52))   
+print(task23_grade_student(44))   
+print(task23_grade_student(35))   
+print(task23_grade_student(10)) 
+print(task23_grade_student(120))  
+
+    #pass
 
 
 # 24
@@ -263,7 +552,14 @@ def task24_swap_values(a, b):
     and returns them swapped.
     Example: swap_values(3, 7) → (7, 3)
     """
-    pass
+
+    return b, a
+
+print(task24_swap_values(3, 7))     
+print(task24_swap_values("x", "y")) 
+print(task24_swap_values(True, False))  
+
+    #pass
 
 
 # 25
@@ -275,7 +571,18 @@ def task25_scope_counter():
     the counter by 1 and print the current count.
     This demonstrates modifying global variables inside functions.
     """
-    pass
+
+    counter = 0
+
+    global counter
+    counter += 1
+    print("Current count:", counter)
+
+task25_scope_counter()
+task25_scope_counter()
+task25_scope_counter()
+
+    #pass
 
 
 # ================================
@@ -291,7 +598,16 @@ def task26_calculate_bmi(weight, height):
     Formula: BMI = weight / (height^2)
     Round the result to 2 decimal places.
     """
-    pass
+
+
+    bmi = weight / (height ** 2)
+    return round(bmi, 2)
+
+print(task26_calculate_bmi(70, 1.75))
+print(task26_calculate_bmi(90, 1.80))  
+print(task26_calculate_bmi(50, 1.60))
+
+    #pass
 
 
 # 27
@@ -302,7 +618,16 @@ def task27_discounted_price(price, discount_percent):
     and returns the final price after discount.
     Example: discounted_price(1000, 20) → 800
     """
-    pass
+
+    discount_amount = (price * discount_percent) / 100
+    final_price = price - discount_amount
+    return round(final_price, 2)
+
+print(task27_discounted_price(100, 20))  
+print(task27_discounted_price(250, 10))  
+print(task27_discounted_price(50, 50))   
+
+    #pass
 
 
 # 28
@@ -316,7 +641,24 @@ def task28_movie_ticket_price(age):
     - Age >= 60: 600
     Return the ticket price.
     """
-    pass
+
+    
+    if age < 12:
+        return 500
+    elif age < 18:
+        return 700
+    elif age < 60:
+        return 1000
+    else:
+        return 600
+
+print(task28_movie_ticket_price(10))  # 500
+print(task28_movie_ticket_price(15))  # 700
+print(task28_movie_ticket_price(30))  # 1000
+print(task28_movie_ticket_price(65))  # 600
+
+
+    #pass
 
 
 # 29
@@ -326,7 +668,17 @@ def task29_shopping_total(prices):
     Write a function that accepts a list of item prices
     and returns the total cost of all items.
     """
-    pass
+    
+    total = 0
+    for price in prices:
+        total += price
+    return total
+
+print(task29_shopping_total([100, 200, 300]))  
+print(task29_shopping_total([50, 75, 25]))     
+print(task29_shopping_total([]))               
+
+    #pass
 
 
 # 30
@@ -337,7 +689,15 @@ def task30_convert_to_seconds(hours, minutes, seconds):
     and converts the entire time to total seconds.
     Example: 1h 1m 1s → 3661 seconds
     """
-    pass
+    
+    total_seconds = (hours * 3600) + (minutes * 60) + seconds
+    return total_seconds
+
+print(task30_convert_to_seconds(1, 1, 1))   
+print(task30_convert_to_seconds(0, 30, 0))   
+print(task30_convert_to_seconds(2, 0, 10))   
+
+    #pass
 
 
 # 31
@@ -348,7 +708,22 @@ def task31_find_median(numbers):
     and returns the median value.
     (Hint: Sort the list first, then handle odd/even length cases.)
     """
-    pass
+    
+    numbers.sort()
+    n = len(numbers)
+    mid = n // 2
+
+    if n % 2 == 1:
+        return numbers[mid]
+    else:
+        return (numbers[mid - 1] + numbers[mid]) / 2
+
+print(task31_find_median([3, 1, 2]))    
+print(task31_find_median([4, 2, 7, 1]))    
+print(task31_find_median([10, 20, 30, 40])) 
+print(task31_find_median([5]))             
+
+    #pass
 
 
 # 32
@@ -360,7 +735,19 @@ def task32_parking_fee(hours):
     - Every additional hour: 100 Naira
     Example: parking_fee(5) → 200 + 3*100 = 500
     """
-    pass
+    
+    if hours <= 2:
+        return 200
+    else:
+        extra_hours = hours - 2
+        return 200 + (extra_hours * 100)
+
+print(task32_parking_fee(1))  
+print(task32_parking_fee(2))  
+print(task32_parking_fee(3))
+print(task32_parking_fee(5))  
+
+    #pass
 
 
 # 33
@@ -371,7 +758,15 @@ def task33_word_count(sentence):
     and returns the number of words in it.
     Example: "I love Python" → 3
     """
-    pass
+
+    words = sentence.split()
+    return len(words)
+
+print(task33_word_count("I love Python"))        
+print(task33_word_count("Hello world"))          
+print(task33_word_count("Python is very fun"))   
+
+    #pass
 
 
 # 34
@@ -382,7 +777,17 @@ def task34_capitalize_names(names):
     and returns a new list with each name capitalized.
     Example: ["john", "mary"] → ["John", "Mary"]
     """
-    pass
+    
+    if score >= 50:
+        return "Pass"
+    else:
+        return "Fail"
+
+print(task35_student_pass_fail(75)) 
+print(task35_student_pass_fail(50))  
+print(task35_student_pass_fail(49))  
+
+    #pass
 
 
 # 35
@@ -392,7 +797,14 @@ def task35_student_pass_fail(score):
     Write a function that accepts a student's score
     and returns "Pass" if score >= 50, otherwise "Fail".
     """
-    pass
+    
+    return [name.capitalize() for name in names]
+
+print(task34_capitalize_names(["john", "mary"]))
+print(task34_capitalize_names(["alice", "bob"]))
+print(task34_capitalize_names(["python", "program"]))  
+
+    #pass
 
 
 # 36
@@ -405,7 +817,17 @@ def task36_calculate_fine(days_late):
     - Beyond 10 days: 100 per day
     Example: calculate_fine(7) → 5*20 + 2*50 = 200
     """
-    pass
+    
+    if score >= 50:
+        return "Pass"
+    else:
+        return "Fail"
+
+print(task35_student_pass_fail(75))  
+print(task35_student_pass_fail(50))  
+print(task35_student_pass_fail(49))  
+
+    #pass
 
 
 # 37
@@ -416,7 +838,20 @@ def task37_convert_currency(amount, rate):
     using a given conversion rate.
     Example: convert_currency(100, 1500) → 150000
     """
-    pass
+    
+    if days_late <= 5:
+        fine = days_late * 20
+    elif days_late <= 10:
+        fine = (5 * 20) + (days_late - 5) * 50
+    else:
+        fine = (5 * 20) + (5 * 50) + (days_late - 10) * 100
+    return fine
+
+print(task36_calculate_fine(3)) 
+print(task36_calculate_fine(7)) 
+print(task36_calculate_fine(12))  
+
+    #pass
 
 
 # 38
@@ -426,7 +861,15 @@ def task38_gas_station_bill(liters, price_per_liter):
     Write a function that accepts the number of liters purchased
     and the price per liter, then returns the total cost.
     """
-    pass
+    
+    
+    return amount * rate
+
+print(task37_convert_currency(100, 1500))
+print(task37_convert_currency(50, 800))    
+print(task37_convert_currency(200, 100))   
+
+    #pass
 
 
 # 39
@@ -438,7 +881,15 @@ def task39_is_leap_year(year):
     Rule: Year divisible by 4 → leap year, but divisible by 100 → not leap,
     unless divisible by 400.
     """
-    pass
+    
+    
+    return liters * price_per_liter
+
+print(task38_gas_station_bill(10, 700))   
+print(task38_gas_station_bill(25, 650))   
+print(task38_gas_station_bill(40, 500))   
+
+    #pass
 
 
 # 40
@@ -451,7 +902,22 @@ def task40_password_strength(password):
     - Contains at least one uppercase letter
     Return "Strong" if all conditions are met, otherwise "Weak".
     """
-    pass
+    
+    if year % 400 == 0:
+        return True
+    elif year % 100 == 0:
+        return False
+    elif year % 4 == 0:
+        return True
+    else:
+        return False
+
+print(task39_is_leap_year(2020))  
+print(task39_is_leap_year(1900))  
+print(task39_is_leap_year(2000))  
+print(task39_is_leap_year(2023))  
+
+    #pass
 
 
 # 41
@@ -462,7 +928,22 @@ def task41_shirt_order(quantity, price_per_shirt, discount_threshold=10, discoun
     - If quantity >= discount_threshold, apply discount_rate.
     Example: shirt_order(12, 2000) → discounted price
     """
-    pass
+    
+
+    has_digit = any(char.isdigit() for char in password)
+    has_upper = any(char.isupper() for char in password)
+
+    if len(password) >= 8 and has_digit and has_upper:
+        return "Strong"
+    else:
+        return "Weak"
+
+print(task40_password_strength("Python123"))  
+print(task40_password_strength("python123"))  
+print(task40_password_strength("Python"))     
+print(task40_password_strength("PYTHON2023")) 
+
+    #pass
 
 
 # 42
@@ -472,7 +953,27 @@ def task42_find_mode(numbers):
     Write a function that finds the mode (most frequent number) in a list.
     If there are multiple modes, return any one of them.
     """
-    pass
+    
+    if not numbers:
+        return None  # or raise ValueError("numbers must not be empty")
+
+    frequency = {}
+    
+    
+    for num in numbers:
+        if num in frequency:
+            frequency[num] += 1
+        else:
+            frequency[num] = 1
+    
+    mode = max(frequency, key=frequency.get)
+    return mode
+
+print(task42_find_mode([1, 2, 2, 3, 4]))
+print(task42_find_mode([5, 5, 6, 6, 7]))        
+print(task42_find_mode([10, 10, 10, 2, 3]))     
+
+    #pass
 
 
 # 43
@@ -483,7 +984,25 @@ def task43_student_average(scores):
     and returns the student's average score.
     Example: {"math": 80, "english": 70} → 75.0
     """
-    pass
+    
+    if not scores:
+        return 0.0
+
+    total = 0
+    count = 0
+
+    for subject in scores:
+        total += scores[subject]
+        count += 1
+
+    average = total / count
+    return average
+
+print(task43_student_average({"math": 80, "english": 70}))  
+print(task43_student_average({"science": 90, "art": 60, "pe": 75})) 
+print(task43_student_average({}))  
+
+    #pass
 
 
 # 44
@@ -494,7 +1013,16 @@ def task44_calculate_age(current_year, birth_year):
     and returns the age.
     Example: calculate_age(2025, 2000) → 25
     """
-    pass
+    
+    if current_year < birth_year:
+        return "Invalid input: birth year cannot be in the future"
+    return current_year - birth_year
+
+print(task44_calculate_age(2025, 2000))  
+print(task44_calculate_age(2025, 2025))  
+print(task44_calculate_age(2020, 2025))  
+
+    #pass
 
 
 # 45
@@ -504,7 +1032,21 @@ def task45_salary_after_tax(salary, tax_rate=0.15):
     Write a function that calculates net salary after deducting tax.
     Example: salary_after_tax(100000) → 85000
     """
-    pass
+    
+    if salary < 0:
+        return "Invalid input: salary cannot be negative"
+    if not (0 <= tax_rate <= 1):
+        return "Invalid input: tax_rate must be between 0 and 1"
+    tax = salary * tax_rate
+    net_salary = salary - tax
+    return net_salary
+
+print(task45_salary_after_tax(100000))      
+print(task45_salary_after_tax(50000, 0.2))    
+print(task45_salary_after_tax(-20000))        
+print(task45_salary_after_tax(100000, 1.5))   
+
+    #pass
 
 
 # 46
@@ -516,7 +1058,26 @@ def task46_water_bill(units):
     - Next 20 units → 75 per unit
     - Beyond 50 units → 100 per unit
     """
-    pass
+    
+    if units < 0:
+        return "Invalid input: units cannot be negative"
+
+    bill = 0
+    if units <= 30:
+        bill = units * 50
+    elif units <= 50:
+        bill = (30 * 50) + (units - 30) * 75
+    else:
+        bill = (30 * 50) + (20 * 75) + (units - 50) * 100
+
+    return bill
+
+print(task46_water_bill(25))
+print(task46_water_bill(40))   
+print(task46_water_bill(60))   
+print(task46_water_bill(-5))   
+
+    #pass
 
 
 # 47
@@ -527,7 +1088,19 @@ def task47_find_longest_word(sentence):
     and returns the longest word in it.
     Example: "I love programming" → "programming"
     """
-    pass
+    
+    words = sentence.split()
+    longest = ""
+    for word in words:
+        if len(word) > len(longest):
+            longest = word
+    return longest
+
+print(task47_find_longest_word("I love programming"))       
+print(task47_find_longest_word("Python is fun"))        
+print(task47_find_longest_word("AI will change the world")) 
+
+    #pass
 
 
 # 48
@@ -538,7 +1111,17 @@ def task48_banking_withdraw(balance, withdraw_amount):
     - If withdraw_amount <= balance, return new balance
     - Otherwise return "Insufficient funds"
     """
-    pass
+    
+    if withdraw_amount <= balance:
+        return balance - withdraw_amount
+    else:
+        return "Insufficient funds"
+
+print(task48_banking_withdraw(5000, 2000))  
+print(task48_banking_withdraw(1000, 1500))   
+print(task48_banking_withdraw(750, 750))     
+
+    #pass
 
 
 # 49
@@ -553,7 +1136,32 @@ def task49_calculate_grade_point(score):
     - 40–44 → 1
     - <40 → 0
     """
-    pass
+    
+    if 70 <= score <= 100:
+        return 5
+    elif 60 <= score <= 69:
+        return 4
+    elif 50 <= score <= 59:
+        return 3
+    elif 45 <= score <= 49:
+        return 2
+    elif 40 <= score <= 44:
+        return 1
+    elif 0 <= score < 40:
+        return 0
+    else:
+        return "Invalid score"
+
+print(task49_calculate_grade_point(85)) 
+print(task49_calculate_grade_point(65))    
+print(task49_calculate_grade_point(52)) 
+print(task49_calculate_grade_point(47))    
+print(task49_calculate_grade_point(42))    
+print(task49_calculate_grade_point(30))    
+print(task49_calculate_grade_point(-5))    
+print(task49_calculate_grade_point(120))   
+
+    #pass
 
 
 # 50
@@ -566,4 +1174,19 @@ def task50_weather_advice(temperature, raining):
     - Else if temperature < 15 → "Wear a jacket"
     - Else → "Weather is fine"
     """
-    pass
+    
+    if raining:
+        return "Take an umbrella"
+    elif temperature > 30:
+        return "Wear light clothes"
+    elif temperature < 15:
+        return "Wear a jacket"
+    else:
+        return "Weather is fine"
+
+print(task50_weather_advice(25, True))  
+print(task50_weather_advice(35, False))   
+print(task50_weather_advice(10, False)) 
+print(task50_weather_advice(20, False)) 
+
+    #pass
